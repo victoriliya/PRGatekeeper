@@ -1,12 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "61jxYo8pQQg=",
+  "dgSpecHash": "DJPqL9quZWQ=",
   "success": true,
   "projectFilePath": "/Users/victoriliya/Desktop/devops/PRGatekeeper/WeatherApp/WeatherApp/WeatherApp.csproj",
   "expectedPackageFiles": [
     "/Users/victoriliya/.nuget/packages/microsoft.aspnetcore.openapi/10.0.8/microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
-    "/Users/victoriliya/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
-    "/Users/victoriliya/.nuget/packages/system.text.json/8.0.5/system.text.json.8.0.5.nupkg.sha512"
+    "/Users/victoriliya/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
   ],
   "logs": [
     {
